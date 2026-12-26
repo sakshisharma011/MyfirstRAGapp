@@ -1,0 +1,12 @@
+[server]
+# Only this computer can open the app.
+address = "localhost"
+# In MB. Keep in step with MAX_PDF_MB in config.py.
+maxUploadSize = 50
+
+[browser]
+gatherUsageStats = false
+
+[client]
+# Hides the Deploy button, since this app is meant to stay on your computer.
+toolbarMode = "minimal"
